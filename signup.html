@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Colorful Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="signup-bg">
+
+<div class="card">
+    <h2>Signup</h2>
+
+    <form onsubmit="return signupValidate()">
+
+        <input type="text" id="name" placeholder=" Full Name">
+
+        <input type="email" id="email" placeholder=" Email">
+
+        <input type="password" id="password" placeholder=" Password">
+
+        <input type="password" id="confirmPassword" placeholder=" Confirm Password">
+
+        <button type="submit"> Signup</button>
+
+        <p>Already have account? <a href="index.html">Login</a></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
